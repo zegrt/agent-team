@@ -4,13 +4,27 @@ A skill for director-led work in Claude Code and Codex. Use one agent by default
 
 ## Use it
 
-For solo work, invoke the skill and point the agent at the exact file or reference. For team work, copy [BOARD.md](team/templates/BOARD.md) to the project as `WORKBOARD.md` and add `Read WORKBOARD.md first.` to the project's `CLAUDE.md` or `AGENTS.md`. Give the director, manager and workers separate contact addresses on the board.
+Start a thread with `spin up` and end it with `spin down`. In Claude Code, type `/agent-team` before the command. In Codex, say "use the agent-team skill:" before it. `<issue>` can be a ticket, a link or a sentence. The live file is whatever you are changing: code, a design file, a doc or a timeline.
+
+| You type | The agent |
+|---|---|
+| `spin up <issue>` | Reads the issue, any handoff, `DECISIONS.md` and the live file. Replies with a plan and questions. Edits nothing until you say go. |
+| `spin up <issue> and go` | Plans, then starts. Still stops on an open question. |
+| `spin down` | Says what changed. Writes a handoff only if the work continues in another thread. Proposes memory changes and decisions it inferred; writes them on your yes. |
+
+Optional: add this to the project's `CLAUDE.md` or `AGENTS.md` so every thread finds the same decisions.
+
+```md
+Project decisions are in DECISIONS.md next to the work. Read it before starting and check it against the live file.
+```
+
+For other solo work, invoke the skill and point the agent at the exact file or reference. For team work, copy [BOARD.md](team/templates/BOARD.md) to the project as `WORKBOARD.md` and add `Read WORKBOARD.md first.` to the project's `CLAUDE.md` or `AGENTS.md`. Give the director, manager and workers separate contact addresses on the board.
 
 In Claude Code, invoke it with `/agent-team`. In Codex, say “use the agent-team skill.”
 
 | Path | Contents |
 |---|---|
-| [SKILL.md](SKILL.md) | Mode selection and the solo workflow |
+| [SKILL.md](SKILL.md) | Spin up and spin down, mode selection and the solo workflow |
 | [team/RULES.md](team/RULES.md) | Team workflow, from assignments to verified handoffs and merges |
 | [team/templates/](team/templates/) | Board, brief, report, review, handoff and message forms |
 | [scripts/team.py](scripts/team.py) | Git status, merge rehearsal and approved merges |

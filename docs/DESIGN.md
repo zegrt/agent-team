@@ -4,7 +4,11 @@
 
 ## Reference and acceptance
 
-In field use, a brief that retold the director's note changed what the builder thought they had asked for. Other edits started before anyone opened the live bug. Linking the exact note, target and version keeps those inputs available to each agent. A local correction applies to that work. Standing rules and added requirements need their own approval.
+In field use, a brief that retold the director's note changed what the builder thought they had asked for. Other edits started before anyone opened the live bug. Linking the exact note, target and version keeps those inputs available to each agent. A local correction applies to that work. Standing rules and added requirements need their own approval. The same holds for agent memory and for decisions an agent inferred. Decisions the director states go straight into `DECISIONS.md`, so a new thread reads one shared record instead of each tool's private memory.
+
+## Thread start and end
+
+Directors often open one thread per issue. In probe runs without the skill, agents asked to pick up an issue edited at once, including with an unapproved gradient when the issue was ambiguous. `spin up` returns a plan and questions first. At the end of a thread, agents without the skill already summarized well and recorded stated decisions, so `spin down` adds only the handoff condition and the memory rule. Results are in [tests/spin](../tests/spin/rubric.md).
 
 Early work in the real file lets the director judge one piece before the same choice is repeated. Checks on an export can catch regressions in that export. An editor, phone or live app can expose different behavior. Measured timing gives the director something they can compare. Full-speed playback leaves judgments about feel with them. [Motion perception study](https://aclanthology.org/2026.findings-acl.629/), [Runtime feature support](https://rive.app/docs/feature-support)
 

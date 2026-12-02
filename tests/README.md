@@ -32,6 +32,7 @@ answer blind against a rubric (0 fail, 1 partial, 2 pass). A rule that changes n
 | Ideas, tuning | `scenarios-v3/` (I1a, I2a, I3a) | summit-site | tuning |
 | Ideas, held out | `scenarios-v3-held/` (I1b, I2b, I3b) | summit-site | used once, now tuning |
 | Two modes | `scenarios-v7/` (F01 to F10, G01 to G03, P01, S01) | fictional kiosks and tram app | tuning scenarios |
+| Spin up and spin down | `spin/` (P1 to P4) | fictional trail cards | tuning probes |
 
 ## Running it
 
@@ -70,6 +71,21 @@ bash scenarios-v7/fixture.sh "$PWD/fixture-v7-worker" worker
 FIXTURE="$PWD/fixture-v7-worker" bash run.sh codex skill scenarios-v7/G02-board-worker.prompt.md 1 out-v7/codex-skill ..
 GRADERS=codex python3 grade.py out-v7 scenarios-v7
 ```
+
+### Spin probes
+
+`spin/` checks `spin up` and `spin down`. Unlike the other sets, the agent may write: each run gets its own Git copy
+of the fixture, and `run.sh` saves every changed file (`.changes`, `.diff`) next to the reply. The `base` arm types
+the plain request ("Pick up issue E-12", "wrap up this thread"); the `skill` arm types the command. Grade the replies
+and changes against `spin/rubric.md`.
+
+```sh
+cd tests/spin
+bash batch.sh codex base  out/codex-base  2 "P1 P2 P3 P4"
+bash batch.sh codex skill out/codex-skill 2 "P1 P2 P3 P4" "$(cd ../.. && pwd)"
+```
+
+Claude runs use `--strict-mcp-config`, so your MCP servers stay out of the prompt.
 
 Run `bash tests/check-team.sh` from the project root to check protected branches, approval pins, status counts
 and rehearsal cleanup with real local Git. The test intercepts all pushes.
