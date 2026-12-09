@@ -12,7 +12,7 @@ marker="${TMPDIR:-/tmp}/agent-team-refresh-$key"
 remind() {
   cat <<'TXT'
 agent-team: after a summary, reread the skill's SKILL.md.
-In solo mode, check DECISIONS.md against the live file.
+In solo mode, check the project's decisions record against the live file.
 In team mode, reread team/RULES.md and follow team.start to recover your role and task.
 TXT
 }

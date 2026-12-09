@@ -4,7 +4,7 @@
 
 ## Reference and acceptance
 
-In field use, a brief that retold the director's note changed what the builder thought they had asked for. Other edits started before anyone opened the live bug. Linking the exact note, target and version keeps those inputs available to each agent. A local correction applies to that work. Standing rules and added requirements need their own approval. The same holds for agent memory and for decisions an agent inferred. Decisions the director states go straight into `DECISIONS.md`, so a new thread reads one shared record instead of each tool's private memory.
+In field use, a brief that retold the director's note changed what the builder thought they had asked for. Other edits started before anyone opened the live bug. Linking the exact note, target and version keeps those inputs available to each agent. A local correction applies to that work. Standing rules and added requirements need their own approval. The same holds for agent memory and for decisions an agent inferred. Decisions the director states go straight into `DECISIONS.md`, so a new thread reads one shared record instead of each tool's private memory. When the project already keeps a record that generates its decisions page, that page is the shared record, so agents never start a second one beside it.
 
 ## Thread start and end
 

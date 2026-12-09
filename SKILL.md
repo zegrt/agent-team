@@ -23,6 +23,7 @@ description: Use for director-led work, solo or in separate team sessions. Use w
 
 - Work in the real file. For several pieces or a choice about feel: put one piece there first, link it and tell the director what to play or inspect before repeating it. Finish a clear, small edit in one pass.
 - Keep lasting decisions in `DECISIONS.md` beside the work, about 30 lines. Link each source. Check decisions against the live file. Move superseded entries to `DECISIONS-ARCHIVE.md`.
+- If the project's instructions name another record for decisions, its decisions page is `DECISIONS.md`. Write decisions through its own tool and the handoff where it says. Create no second `DECISIONS.md`, `DECISIONS-ARCHIVE.md` or `HANDOFF.md`.
 - Keep the thread while its history helps. For unrelated work or a repeated miss: return to the reference and start fresh. Leave three lines: live file and version, reference and current decision, next move or question.
 - If a second agent can answer one testable question that changes the next move: give it the exact version and ask for reproducible evidence. Keep the edit in your session.
 
